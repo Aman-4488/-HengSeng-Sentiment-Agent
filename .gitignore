@@ -1,0 +1,40 @@
+# Virtual Environments
+venv/
+venv311/
+.venv/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# Raw Scraped Data
+data/raw/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+# Environment files
+.env.local
+.env.production
+
+# Trained model artifacts
+models/saved_models/*.pkl
+
+# Generated datasets
+data/processed/*
+
+# Generated reports
+reports/predictions/*
+reports/sentiment/*
